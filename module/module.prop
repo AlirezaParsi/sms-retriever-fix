@@ -1,0 +1,6 @@
+id=smsretrieverfix
+name=SMS Retriever Fix
+version=v1.0
+versionCode=1
+author=AlirezaParsi
+description=Brings back one-tap SMS code autofill on ROMs where Play Services fails to deliver SMS Retriever codes. Root, outside every app, no network.
